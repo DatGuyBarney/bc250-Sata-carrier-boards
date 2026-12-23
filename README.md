@@ -4,8 +4,6 @@ This project started in the bc250 unofficial discord. Thank you to lean.png on d
 
 Add a SATA port to a BC-250 by tapping its third SATA lane. This repo has four hardware variants (For now) with Gerbers, source, BOM, pinouts and assembly notes for each. I hope yall enjoy!
 
-![MK2 board](BC250-SATA-Adapter/docs/images/mk2_board_render.png)
-
 ## Pick a Version
 Choose whatever you want to use
 
