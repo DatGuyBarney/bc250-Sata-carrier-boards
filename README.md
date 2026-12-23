@@ -32,7 +32,11 @@ All versions take the same signals from the same places. The tap caps sit betwee
 M2SC42 and M2SC26 have +3.3V_RUN on pad 1; they are used only as ground points. The caps are 0402 (about 1.0 x 0.5 mm).
 
 ![Tap location](BC250-SATA-Adapter/docs/images/fig01_tap_location.png)
+
+
 ![Tap caps named](BC250-SATA-Adapter/docs/images/fig02_tap_caps_named.png)
+
+
 ![U3C13 power cap](BC250-SATA-Adapter/docs/images/fig04_u3c13_power_photo.png)
 
 ## SATA connector pinout (all boards)
@@ -118,6 +122,8 @@ This is the easiest board to use, and it is not difficult to set up.
 
 ## 02 PCIe-connector board (MK1)
 ![MK1 top](BC250-SATA-Adapter/docs/images/mk1_board_top_labeled.png)
+
+
 ![MK1 bottom](BC250-SATA-Adapter/docs/images/mk1_board_bottom_labeled.png)
 
 **This is:** "BC250 PCISATA MK1". A 2-layer, 41.4 x 29.0 mm board with the SATA connector (J2) on top and a right-angle PCIe 8-pin header (J1) on the bottom. Two M3 mounting holes.
@@ -190,6 +196,8 @@ Plug-side parts for the pigtail (PCIe 8-pin housing, crimp pins, wire) are cover
 **I have not ordered any ribbons due to cost, so I have not been able to test the ribbons or ribbon carrier board**
 
 ![MK2 top](BC250-SATA-Adapter/docs/images/mk2_board_top_labeled.png)
+
+
 ![MK2 bottom](BC250-SATA-Adapter/docs/images/mk2_board_bottom_labeled.png)
 
 **This is:** "BC250 PCISATA MK2". A 2-layer, 41.4 x 24.0 mm board with the SATA connector (J2) on top and a 9-pin, 1.00 mm ZIF ribbon connector (J3) on the bottom. It has a 2.4 x 2.4 mm "+12V" solder pad on the top side, east edge.
@@ -234,7 +242,11 @@ This is the carrier for the [flex ribbon](#04-flex-ribbon-rev-c). The ribbon bri
 
 ## 04 Flex ribbon (REV C)
 ![Flex overview](BC250-SATA-Adapter/docs/images/flex_overview_labeled.png)
+
+
 ![Flex tap end](BC250-SATA-Adapter/docs/images/flex_tap_end_labeled.png)
+
+
 ![Flex fingers](BC250-SATA-Adapter/docs/images/flex_fingers_labeled.png)
 
 **This is:** a 9-conductor, 2-layer flexible PCB (about 31.3 x 78 mm). One end has solder pads for the BC250 tap caps and the power cap; the other end has gold fingers for J3 on the MK2 board.
