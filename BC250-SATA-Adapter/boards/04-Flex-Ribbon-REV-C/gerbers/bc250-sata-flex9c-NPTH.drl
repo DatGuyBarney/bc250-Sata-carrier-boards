@@ -1,0 +1,10 @@
+M48
+;DRILL file
+;TF.FileFunction,NonPlated,1,{L},NPTH
+FMAT,2
+METRIC,TZ
+T1C3.400
+%
+T1
+X-11.4000Y-3.2000
+M30
