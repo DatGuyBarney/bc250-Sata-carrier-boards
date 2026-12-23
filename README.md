@@ -295,10 +295,10 @@ Order spec (PCBWay-style flex form):
 
 ## Known limitations
 - No fab DRC, KiCad import or signal-integrity simulation has been run. The flex differential impedance (about 100 ohm) is a hand estimate.
-- J2 and J3 footprints were built from the connector STEP model and the KiCad library, not the Molex drawings.
-- BC250 cap pad sizes are assumed 0402 sizes; tap positions and the flex route came from an angled photo and could be off by about 1 mm.
+- J2 and J3 footprints were built from the connector STEP model and the KiCad library, not the Molex drawings, which I couldnt find a good one. 
+- BC250 cap pad sizes are assumed 0402 sizes; tap positions and the flex route came from an angled photo/step file from discord and could be off by about 1 mm.
 - The PCIe header pin numbering follows a pinout diagram and board geometry; verify with continuity.
-- Gerber and drill files load in a viewer library, but have not been checked by a fab yet.
+- Gerber and drill files load in a viewer library, but have not been checked by a fab yet. I havent received any boards in the mail just yet. 
 
 
 
