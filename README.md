@@ -79,7 +79,7 @@ The RX and TX pairs cross over on the PCB, so the wires and the ribbon never hav
 **This is is:** a 1-layer, 41.4 x 20.5 mm board with the SATA connector (J2), the 5 V fuse and capacitors, and a row of wire pads. 12 V has its own round wire pad.
 This is the easiest board to use, and it is not difficult to set up. 
 
-**Files:** [`boards/01-Wire-Pad-Board`](boards/01-Wire-Pad-Board) ([Gerbers](boards/01-Wire-Pad-Board/gerbers), [assembly guide](boards/01-Wire-Pad-Board/ASSEMBLY.md))
+**Files:** [`boards/01-Wire-Pad-Board`](boards/01-Wire-Pad-Board) ([Gerbers](boards/01-Wire-Pad-Board/gerbers), [assembly guide](BC250-SATA-Adapter/docs/01-Wire-Pad-Board-ASSEMBLY.md))
 
 ### Pinout: wire pads, west to east
 ![Wire pads](BC250-SATA-Adapter/docs/images/pinout_5_wire_pads.png)
@@ -103,7 +103,7 @@ This is the easiest board to use, and it is not difficult to set up.
 | F1 | 1 | Fuse / jumper in the 5 V path | Bourns MF-NSMF150-2 (PTC, 6 V, 1.5 A hold) | 1206 | Or fit a 0 ohm 1206 jumper. Alternates: Bourns MF-NSML150/6-2, Littelfuse NANOSMDC150F-2. |
 | C1 | 1 | Bulk capacitor 22 uF 16 V X5R | Samsung CL21A226MOQNNNE | 0805 | Also CL21A226KOQNNNE (+/-10%). |
 | C2 | 1 | Decoupling capacitor 100 nF 16 V X7R | Samsung CL05B104KO5NNNC | 0402 |  |
- Details in the [assembly guide](boards/01-Wire-Pad-Board/ASSEMBLY.md).
+ Details in the [assembly guide](BC250-SATA-Adapter/docs/01-Wire-Pad-Board-ASSEMBLY.md).
 
 <details><summary>Board order spec</summary>
 
@@ -129,7 +129,7 @@ This is the easiest board to use, and it is not difficult to set up.
 **This is:** "BC250 PCISATA MK1". A 2-layer, 41.4 x 29.0 mm board with the SATA connector (J2) on top and a right-angle PCIe 8-pin header (J1) on the bottom. Two M3 mounting holes.
 This is what I am using. It just makes sense to me. I can unplug and replug, and I didnt have to worry about bending or breaking a ribbon cable. 
 
-**Files:** [`boards/02-PCIe-Connector-Board-MK1`](boards/02-PCIe-Connector-Board-MK1) ([Gerbers](boards/02-PCIe-Connector-Board-MK1/gerbers), [assembly guide](boards/02-PCIe-Connector-Board-MK1/01-Wire-Pad-Board-ASSEMBLY.md))
+**Files:** [`boards/02-PCIe-Connector-Board-MK1`](boards/02-PCIe-Connector-Board-MK1) ([Gerbers](boards/02-PCIe-Connector-Board-MK1/gerbers), [assembly guide](BC250-SATA-Adapter/docs/02-PCIe-Connector-Board-MK1-ASSEMBLY.md))
 
 > **Warning:** this is **not** a PC power-supply pinout. A PSU cable has 12 V on pins 1-3. Do not plug this board into a PSU cable.
 
@@ -174,7 +174,7 @@ M2SC26 is an optional extra ground: jumper it to M2SC42.
 | C1 | 1 | Bulk capacitor 22 uF 16 V X5R | Samsung CL21A226MOQNNNE | 0805 | Also CL21A226KOQNNNE (+/-10%). |
 | C2 | 1 | Decoupling capacitor 100 nF 16 V X7R | Samsung CL05B104KO5NNNC | 0402 |  |
 
-Plug-side parts for the pigtail (PCIe 8-pin housing, crimp pins, wire) are covered in the [assembly guide](boards/02-PCIe-Connector-Board-MK1-ASSEMBLY.md).
+Plug-side parts for the pigtail (PCIe 8-pin housing, crimp pins, wire) are covered in the [assembly guide](BC250-SATA-Adapter/docs/02-PCIe-Connector-Board-MK1-ASSEMBLY.md).
 
 <details><summary>Board order spec</summary>
 
@@ -203,7 +203,7 @@ Plug-side parts for the pigtail (PCIe 8-pin housing, crimp pins, wire) are cover
 **This is:** "BC250 PCISATA MK2". A 2-layer, 41.4 x 24.0 mm board with the SATA connector (J2) on top and a 9-pin, 1.00 mm ZIF ribbon connector (J3) on the bottom. It has a 2.4 x 2.4 mm "+12V" solder pad on the top side, east edge.
 This is the carrier for the [flex ribbon](#04-flex-ribbon-rev-c). The ribbon brings the tapped data lines, 5 V and ground to J3 and the board passes them on to the SATA connector.
 
-**Files:** [`boards/03-Ribbon-Carrier-Board-MK2`](boards/03-Ribbon-Carrier-Board-MK2) ([Gerbers](boards/03-Ribbon-Carrier-Board-MK2/gerbers), [assembly guide](boards/03-Ribbon-Carrier-Board-MK2/03-Ribbon-Carrier-Board-MK2-ASSEMBLY.md))
+**Files:** [`boards/03-Ribbon-Carrier-Board-MK2`](boards/03-Ribbon-Carrier-Board-MK2) ([Gerbers](boards/03-Ribbon-Carrier-Board-MK2/gerbers), [assembly guide](BC250-SATA-Adapter/docs/03-Ribbon-Carrier-Board-MK2-ASSEMBLY.md))
 
 ### Pinout: J3 ribbon connector, west to east (board top view)
 ![J3 pinout](BC250-SATA-Adapter/docs/images/pinout_4_ribbon_j3.png)
@@ -255,7 +255,7 @@ This is the carrier for the [flex ribbon](#04-flex-ribbon-rev-c). The ribbon bri
 
 ![Ribbon route](BC250-SATA-Adapter/docs/images/fig06_ribbon_route_photo.png)
 
-**Files:** [`boards/04-Flex-Ribbon-REV-C`](boards/04-Flex-Ribbon-REV-C) ([Gerbers](boards/04-Flex-Ribbon-REV-C/gerbers), [assembly guide](boards/04-Flex-Ribbon-REV-C/04-Flex-Ribbon-REV-C-ASSEMBLY.md))
+**Files:** [`boards/04-Flex-Ribbon-REV-C`](boards/04-Flex-Ribbon-REV-C) ([Gerbers](boards/04-Flex-Ribbon-REV-C/gerbers), [assembly guide](BC250-SATA-Adapter/docs/04-Flex-Ribbon-REV-C-ASSEMBLY.md))
 
 ### Pinout: finger end to BC250 (west to east, same order as J3)
 | Finger | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
