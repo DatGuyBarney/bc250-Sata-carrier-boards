@@ -285,13 +285,54 @@ Order spec (PCBWay-style flex form):
 
 **I have not ordered any ribbons due to cost, so I have not been able to test the ribbons or ribbon carrier board**
 
+
+## Check that the SATA drive is working
+
+After wiring the adapter, plug in a SATA SSD, boot Linux and run this in a terminal:
+
+```
+sudo dmesg | grep -i "SATA Link"
+```
+
+![SATA link check](BC250-SATA-Adapter/docs/images/sata_check_command.png)
+
+A working adapter prints a line like this:
+
+```
+ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
+```
+
+- **`SATA link up 6.0 Gbps`**: the BC250 found the drive and the link trained at full SATA III speed.
+- **`SStatus 133`**: a device is present, the link is established at 6 Gbps (generation 3), and it is active.
+- **No output**: no drive was detected. Check the drive's power, the wires to the tap caps (outer pad, pad 2), the RX and TX wires not being swapped, and that no SATA drive is in the M.2 slot at the same time.
+- **A lower speed (1.5 or 3.0 Gbps)**: the link works but came up at a lower speed. Shorten or re-solder the data wires and check the grounds. It could also just be a slower sata ssd. 
+
+To confirm the drive itself is visible, run:
+
+```
+lsblk -d -o NAME,TRAN,MODEL,SIZE
+```
+
+The adapter's drive shows `sata` in the `TRAN` column.
+
+The second command in the picture checks the NVMe drive in the M.2 slot, not the SATA drive:
+
+```
+sudo lspci -d ::0108 -vv | grep -E "LnkCap:|LnkSta:"
+```
+
+PCI class `0108` is an NVMe controller. In the example, the drive can do PCIe 16 GT/s x4 (`LnkCap`), but the slot runs it at 5 GT/s x2 (`LnkSta`), marked "downgraded". That is the slot's limit and is normal on the BC250. It shows an NVMe drive and the SATA adapter working at the same time.
+
+
+
 ---
 
-## Tips
+## Tips over all
 - Use a fine iron tip and flux. Solder to the **outer** pad of each tap cap, with short heat. The caps are tiny.
 - Keep data wires short, and keep each pair (RX+/RX-, TX+/TX-) the same length.
 - Before first power-up, check with a meter that 5 V is not shorted to GND at the SATA connector and that the 5 V wire goes to U3C13 pad 1.
 - Test with a 2.5 inch SSD first. A 3.5 inch drive needs 12 V and a large spin-up current; the 5V_DUAL current limit is not known and F1 holds only 1.5 A.
+- Make sure your ssd is formatted afterward. Saw someone do the whole thing correctly and their ssd wouldnt show up in dolphin because it was not formatted. 
 
 ## Known limitations
 - No fab DRC, KiCad import or signal-integrity simulation has been run. The flex differential impedance (about 100 ohm) is a hand estimate.
