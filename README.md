@@ -294,7 +294,7 @@ After wiring the adapter, plug in a SATA SSD, boot Linux and run this in a termi
 sudo dmesg | grep -i "SATA Link"
 ```
 
-![SATA link check](BC250-SATA-Adapter/docs/images/sata_check_command.png)
+![SATA link check](BC250-SATA-Adapter/docs/images/Examplecheckcommand.png)
 
 A working adapter prints a line like this:
 
