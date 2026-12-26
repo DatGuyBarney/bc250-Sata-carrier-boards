@@ -4,7 +4,7 @@
 
 **This is what it do:** to carry the SATA lane, 5 V and ground from the BC250 to the MK2 carrier board. The shape follows the route marked on the BC250 photo: up the left side of the cap row, along the top over the M3 hole and off the board edge (clear of the M.2 slot), then back to the carrier board. A separate arm goes to the U3C13 power cap.
 
-![Overview](../../docs/images/flex_overview_labeled.png)
+
 
 
 ## Finger map (finger 1 is on the left when the 5v arm is on the right)
@@ -12,8 +12,6 @@
 |---|---|---|---|---|---|---|---|---|---|
 | Signal | RX- | RX+ | GND | TX+ | TX- | GND | 5V | 5V | GND |
 
-![Fingers](../../docs/images/flex_fingers_labeled.png)
-![Ribbon pinout](../../docs/images/pinout_4_ribbon_j3.png)
 
 ## Tap map
 | Cap on the BC250 | Which pad | Signal | Goes to SATA pin |
@@ -27,7 +25,6 @@
 | U3C13 | pad 1 | 5 V (5V_DUAL rail) | 5 V pins |
 | U3C13 | pad 2 | GND | GND |
 
-![Tap end](../../docs/images/flex_tap_end_labeled.png)
 
 ## Ordering
 - 2-layer polyimide flex, 0.5 oz copper, yellow coverlay, ENIG.
@@ -39,11 +36,11 @@
 The MK2 carrier board (folder 03) with J3 fitted. For assembly: flux, solder paste or thin solder, fine tip iron or hot air, isopropyl alcohol, Kapton tape, a multimeter, and a paper print of the outline.
 
 ## Assembly
-1. **Dry fit first.** Print `Edge_Cuts` at 100 % on paper, cut it out and lay it on the BC250 (see [route photo](../../docs/images/fig06_ribbon_route_photo.png)). The tap window must sit over the six caps, the 3.4 mm hole must line up with the M3 hole, and the arm must reach U3C13. (I personally have not tested it. I only printed out a piece of paper and lined it up. I do not know if it is correct so I would do this first to check and make sure its the correct size)
+1. **Dry fit first.** Print `Edge_Cuts` at 100 % on paper, cut it out and lay it on the BC250. The tap window must sit over the six caps, the 3.4 mm hole must line up with the M3 hole, and the arm must reach U3C13. (I personally have not tested it. I only printed out a piece of paper and lined it up. I do not know if it is correct so I would do this first to check and make sure its the correct size)
 2. **Clean** the six caps and the two U3C13 pads with isopropyl alcohol and add flux.
 3. **Tap caps.** Hold the flex with Kapton tape so that the window is centred on the six caps (grey in the picture above). The gold pads on the outer (south) side of each cap are the connected pads and go on pad 2 of the cap. The pads on the inner side (towards the M2U2 mux) are floating anchors that only hold the flex down; solder them to pad 1 for strength. Each pad has a hole, so you can touch the pad with the iron and see the solder flow through. Do the two ground caps first, then the data caps.
 4. **Check** under magnification that there is no solder between the neighbouring pads, and that there is continuity from each finger to its cap.
-5. **Power arm.** Solder the pad marked **5V** to U3C13 pad 1 (5V_DUAL) and the pad marked **GND** to U3C13 pad 2 (see [U3C13 photo](../../docs/images/fig04_u3c13_power_photo.png)). Check 5 V to GND for no short.
+5. **Power arm.** Solder the pad marked **5V** to U3C13 pad 1 (5V_DUAL) and the pad marked **GND** to U3C13 pad 2. Check 5 V to GND for no short.
 6. **Route the ribbon** over the M3 hole and off the board edge. Fold it with a gentle bend (radius 2 mm or more) away from the pads, and never bend the finger end. The stiffened area stays flat.
 7. **Plug into J3:** open the lock lever, slide the fingers in until they stop, with the gold fingers facing the board, then close the lever. Check that the fingers are straight in the connector.
 8. **Power test** with no drive attached (see the MK2 guide, folder 03).
@@ -53,8 +50,7 @@ The MK2 carrier board (folder 03) with J3 fitted. For assembly: flux, solder pas
 - Do not pull on the ribbon when the drive is plugged in; fix the tail to the case with tape.
 - If a lane is not detected, check pad 2 versus pad 1 on the data caps first: pad 1 goes to the mux, not the SoC.
 
-![Route photo](../../docs/images/fig06_ribbon_route_photo.png)
-![Tap location](../../docs/images/fig01_tap_location.png)
+
 
 ## Outside references
 - [iFixit: How to solder and desolder connections](https://www.ifixit.com/Guide/How+To+Solder+and+Desolder+Connections/750) - general technique, step by step with photos
