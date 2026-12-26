@@ -94,7 +94,7 @@ This is the easiest board to use, and it is not difficult to set up.
 | GND | M2SC26 pad 2 |
 | GND | U3C13 pad 2 |
 | 5V | U3C13 pad 1 |
-| 12V | 12 V point (see [Power](#power-5-v-12-v-33-v)) |
+| 12V | 12 V point (see [Power](BC250-SATA-Adapter/docs/images/bc250microfit12v2.jpg) and [Power](BC250-SATA-Adapter/docs/images/Bc250microfit12.jpg)) |
 
 ### BOM (per board)
 | Ref | Qty | Description | Part number | Package | Notes |
