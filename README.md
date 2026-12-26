@@ -203,7 +203,7 @@ Plug-side parts for the pigtail (PCIe 8-pin housing, crimp pins, wire) are cover
 **This is:** "BC250 PCISATA MK2". A 2-layer, 41.4 x 24.0 mm board with the SATA connector (J2) on top and a 9-pin, 1.00 mm ZIF ribbon connector (J3) on the bottom. It has a 2.4 x 2.4 mm "+12V" solder pad on the top side, east edge.
 This is the carrier for the [flex ribbon](#04-flex-ribbon-rev-c). The ribbon brings the tapped data lines, 5 V and ground to J3 and the board passes them on to the SATA connector.
 
-**Files:** [`boards/03-Ribbon-Carrier-Board-MK2`](boards/03-Ribbon-Carrier-Board-MK2) ([Gerbers](boards/03-Ribbon-Carrier-Board-MK2/gerbers), [assembly guide](boards/03-Ribbon-Carrier-Board-MK2/ASSEMBLY.md))
+**Files:** [`boards/03-Ribbon-Carrier-Board-MK2`](boards/03-Ribbon-Carrier-Board-MK2) ([Gerbers](boards/03-Ribbon-Carrier-Board-MK2/gerbers), [assembly guide](boards/03-Ribbon-Carrier-Board-MK2/04-Flex-Ribbon-REV-C-ASSEMBLY.md))
 
 ### Pinout: J3 ribbon connector, west to east (board top view)
 ![J3 pinout](BC250-SATA-Adapter/docs/images/pinout_4_ribbon_j3.png)
