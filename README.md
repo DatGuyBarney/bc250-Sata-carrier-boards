@@ -251,7 +251,7 @@ This is the carrier for the [flex ribbon](#04-flex-ribbon-rev-c). The ribbon bri
 
 **This is:** a 9-conductor, 2-layer flexible PCB (about 31.3 x 78 mm). One end has solder pads for the BC250 tap caps and the power cap; the other end has gold fingers for J3 on the MK2 board.
 
-**What it is for:** connects the BC250 tap points to the MK2 board. It follows a route that goes round the M.2 slot and bends to the back of the BC250. The shape follows a route drawn on a BC250 photo. I drew it using the pen on my s24 ultra at work and was too lazy to make a better one, sorry!
+**What it do:** connects the BC250 tap points to the MK2 board. It follows a route that goes round the M.2 slot and bends to the back of the BC250. The shape follows a route drawn on a BC250 photo. I drew it using the pen on my s24 ultra at work and was too lazy to make a better one, sorry!
 
 ![Ribbon route](BC250-SATA-Adapter/docs/images/fig06_ribbon_route_photo.png)
 
@@ -305,6 +305,7 @@ ata1: SATA link up 6.0 Gbps (SStatus 133 SControl 300)
 - **`SATA link up 6.0 Gbps`**: the BC250 found the drive and the link trained at full SATA III speed.
 - **`SStatus 133`**: a device is present, the link is established at 6 Gbps (generation 3), and it is active.
 - **No output**: no drive was detected. Check the drive's power, the wires to the tap caps (outer pad, pad 2), the RX and TX wires not being swapped, and that no SATA drive is in the M.2 slot at the same time.
+> **Note:** The tapped lane may be the same SATA lane the M.2 slot uses. A SATA-mode M.2 SSD in the slot at the same time as a drive on this adapter is untested and may not work. NVMe drives and PCIe cards (such as ASM1166 SATA cards) use PCIe lanes and are not affected.
 - **A lower speed (1.5 or 3.0 Gbps)**: the link works but came up at a lower speed. Shorten or re-solder the data wires and check the grounds. It could also just be a slower sata ssd. 
 
 To confirm the drive itself is visible, run:
@@ -322,7 +323,6 @@ sudo lspci -d ::0108 -vv | grep -E "LnkCap:|LnkSta:"
 ```
 
 PCI class `0108` is an NVMe controller. In the example, the drive can do PCIe 16 GT/s x4 (`LnkCap`), but the slot runs it at 5 GT/s x2 (`LnkSta`), marked "downgraded". That is the slot's limit and is normal on the BC250. It shows an NVMe drive and the SATA adapter working at the same time.
-
 
 
 ---
