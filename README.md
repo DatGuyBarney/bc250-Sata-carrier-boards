@@ -340,6 +340,7 @@ PCI class `0108` is an NVMe controller. In the example, the drive can do PCIe 16
 - BC250 cap pad sizes are assumed 0402 sizes; tap positions and the flex route came from an angled photo/step file from discord and could be off by about 1 mm. Due to expense, I have not ordered the boards. I printed off the board on a piece of paper and made sure it lined up, but havent done any actual checks with the ribbon. its too expensive for me to make at the moment. 
 - The PCIe header pin numbering follows a pinout diagram and board geometry; verify with continuity.
 - Gerber and drill files load in a viewer library, but the ribbon and carrier board for it have not been checked irl yet. 
--On a good note, the first two boards have been checked and they do work. 
+- On a good note, the first two boards have been checked and they do work. 
+- Sata m.2s and sata to nvme adapters that don't convert sata to the nvme protocol may not work. I do not have any of these so I cannot test it. If it uses the sata protocol, it may not be compatible with this board is the short story. If anyone can test this and report the results, let me know. I can't currently go buy tons of adapters and ssds to check compatibility. 
 
 
