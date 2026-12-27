@@ -341,6 +341,7 @@ PCI class `0108` is an NVMe controller. In the example, the drive can do PCIe 16
 - The PCIe header pin numbering follows a pinout diagram and board geometry; verify with continuity.
 - Gerber and drill files load in a viewer library, but the ribbon and carrier board for it have not been checked irl yet. 
 - On a good note, the first two boards have been checked and they do work. 
-- Sata m.2s and sata to nvme adapters that don't convert sata to the nvme protocol may not work. I do not have any of these so I cannot test it. If it uses the sata protocol, it may not be compatible with this board is the short story. If anyone can test this and report the results, let me know. I can't currently go buy tons of adapters and ssds to check compatibility. 
+- Sata m.2s and sata to nvme adapters that don't convert sata to the nvme protocol or use a seperate sata controller like the asm1166, may not work. I do not have any of these so I cannot test it. If it uses the sata protocol, it may not be compatible with this board is the short story. If anyone can test this and report the results, let me know. I can't currently go buy tons of adapters and ssds to check compatibility. 
+-The explanation for the line above is that the mux can run both sata and nvme, but not both at once. There is only one of each controller on the board to my knowledge. If anyone can confirm or deny for sure, it would help me a lot! 
 
 
